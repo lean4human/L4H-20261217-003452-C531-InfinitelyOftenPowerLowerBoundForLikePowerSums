@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-003452-C531-InfinitelyOftenPowerLowerBoundForLikePowerSums",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "852b57e77486690e92e30e9ee359baecb273eaa578bb542906a82cad86d7334a",
+      "source": {
+        "revision": "00323a5e46aa94ba78a29a2dea077abcafa1288b",
+        "path": "README.md",
+        "sha256": "c681ec9049f7d31ba959866dc0100b576f3cd294bb4f5bde692b3958d5c105d5",
+        "authors": [
+          "Paul Erdős",
+          "Ronald L. Graham"
+        ],
+        "locator": "Erdős Problems 322, main statement, second question. Erdős and Graham (1980), section 5, printed p. 46, PDF p. 42, the prediction for every exponent above three, following Mahler’s cubic case.",
+        "prior_credit": "Mahler proved the cubic case in 1936. Barreto and Price give a conditional answer in the opposite direction when the exponent is at least four and its successor is prime."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every fixed integer $k\\ge 3$, does there exist a real $c>0$ for which $r_k(n)>n^c$ for infinitely many positive integers $n$? The exponent $c$ may depend on $k$.",
+          "title": "Erdős Problem 322 on power lower bounds for representations by like powers",
+          "value": "This formalizes the question separately for each exponent and records the distinction between Mahler’s affirmative cubic case and the predicted failure of Hypothesis K at higher exponents."
+        },
+        "zh": {
+          "statement": "对每个固定的整数 $k\\ge 3$，是否存在实数 $c>0$，使无穷多个正整数 $n$ 满足 $r_k(n)>n^c$？指数 $c$ 可以依赖于 $k$。",
+          "title": "Erdős 第 322 题中同次幂和表示数的正幂下界",
+          "value": "该命题逐个固定指数提出问题，可精确区分 Mahler 已肯定回答的立方情形与更高指数上假设 K 失效的预测。"
+        }
+      }
+    }
+  }
 }
